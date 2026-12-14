@@ -26,5 +26,4 @@ Ramadan does not match calendar months exactly. Harvest seasons, inflation,
 insecurity and possible data errors may also affect prices. With only
 10 Ramadans, this does not prove that Ramadan causes price rises.
 
-## Note
-This was a guided project completed with AI assistance.
+

@@ -26,4 +26,18 @@ Ramadan does not match calendar months exactly. Harvest seasons, inflation,
 insecurity and possible data errors may also affect prices. With only
 10 Ramadans, this does not prove that Ramadan causes price rises.
 
+## Note
+This was a guided project completed with AI assistance.
+
+## How to reproduce
+1. Download "Nigeria - Food Prices" (wfp_food_prices_nga.csv) from
+   data.humdata.org (World Food Programme).
+2. Open ramadan_food_prices.ipynb in Google Colab.
+3. Upload the CSV file and run the cells in order.
+
+## Tools
+Python, pandas, matplotlib
+
+## Author
+Abubakar Sadiq Salihu, B.Sc. Computer Science, Gombe State University
 
